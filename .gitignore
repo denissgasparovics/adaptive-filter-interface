@@ -7,6 +7,12 @@
 bin/
 obj/
 
+# Python cache directories
+__pycache__/
+
+# Python compiled files
+*.pyc
+
 # Node
 node_modules/
 dist/
