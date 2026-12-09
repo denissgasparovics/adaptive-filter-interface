@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="lv">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Darbinieku saraksta pārvaldība</title>
+    <link rel="stylesheet" href="styles.css">
+    <script defer src="commands.js"></script>
+    <script defer src="ui.js"></script>
+</head>
+<body>
+    <main>
+        <header class="page-heading">
+            <h1>Darbinieku saraksta pārvaldība</h1>
+        </header>
+
+        <section class="panel" aria-labelledby="command-label">
+            <form id="command-form">
+                <label id="command-label" for="command">Teksta komanda</label>
+                <div class="command-row">
+                    <input id="command" type="text" autocomplete="off" spellcheck="false"
+                        aria-describedby="command-examples">
+                    <button class="primary" type="submit">Izpildīt</button>
+                    <button id="undo" type="button" disabled>Atsaukt</button>
+                </div>
+            </form>
+            <ul id="command-examples" aria-label="Komandu piemēri">
+                <li><code>pievienot Anna Ozola | IT</code></li>
+                <li><code>saraksts</code></li>
+                <li><code>dzest 2</code></li>
+            </ul>
+            <p id="result" class="result" role="status" aria-atomic="true"></p>
+        </section>
+
+        <section class="panel macro" aria-labelledby="macro-heading">
+            <div>
+                <h2 id="macro-heading">Makro</h2>
+                <p id="macro-state" role="status">Makro vēl nav saglabāts.</p>
+            </div>
+            <div class="macro-actions">
+                <button id="start" type="button">Sākt ierakstu</button>
+                <button id="stop" type="button" disabled>Beigt ierakstu</button>
+                <button id="play" type="button" disabled>Palaist makro</button>
+            </div>
+        </section>
+
+        <section class="panel employees" aria-labelledby="employees-heading">
+            <div class="table-heading">
+                <h2 id="employees-heading">Darbinieki</h2>
+                <span id="employee-count" aria-label="Darbinieku skaits">0</span>
+            </div>
+            <table>
+                <thead>
+                    <tr><th scope="col">Nr.</th><th scope="col">Vārds un uzvārds</th><th scope="col">Nodaļa</th></tr>
+                </thead>
+                <tbody id="employees"></tbody>
+            </table>
+            <p id="empty">Darbinieku saraksts ir tukšs.</p>
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,99 @@
+:root {
+    color-scheme: light;
+    font-family: system-ui, sans-serif;
+    color: #172a35;
+    background: #edf2f2;
+}
+
+* { box-sizing: border-box; }
+
+body { margin: 0; }
+
+main {
+    max-width: 62rem;
+    margin: 0 auto;
+    padding: clamp(2rem, 7vw, 4.5rem) clamp(1rem, 5vw, 3rem);
+}
+
+.page-heading { margin-bottom: 1.65rem; }
+
+h1 {
+    margin: 0;
+    font-size: clamp(1.95rem, 5vw, 3.2rem);
+    line-height: 1.1;
+    letter-spacing: -.045em;
+}
+
+h2 { margin: 0; font-size: 1.1rem; }
+
+.panel {
+    background: #fff;
+    border: 1px solid #d5e0e0;
+    border-radius: .9rem;
+    padding: clamp(1rem, 3vw, 1.5rem);
+    margin-bottom: 1rem;
+}
+
+label { display: block; font-weight: 700; margin-bottom: .6rem; }
+
+.command-row,
+.macro-actions { display: flex; flex-wrap: wrap; gap: .55rem; }
+
+input,
+button {
+    border: 1px solid #aebebe;
+    border-radius: .48rem;
+    font: inherit;
+    min-height: 2.75rem;
+    padding: .5rem .85rem;
+    color: inherit;
+    background: #fff;
+}
+
+input { flex: 1 1 15rem; min-width: 0; }
+
+button { font-weight: 650; cursor: pointer; }
+button:hover:not(:disabled) { background: #e9f2f1; }
+button.primary { background: #08645a; color: #fff; border-color: #08645a; }
+button.primary:hover { background: #075348; }
+button:disabled { color: #627377; background: #edf2f2; border-color: #d7dfdf; cursor: default; }
+:focus-visible { outline: 2px solid #08786a; outline-offset: 3px; }
+
+#command-examples {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem;
+    margin: .8rem 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+code {
+    display: inline-block;
+    padding: .22rem .45rem;
+    border-radius: .3rem;
+    font-size: .85rem;
+    background: #edf4f3;
+    color: #234849;
+}
+
+.result {
+    margin: .9rem 0 0;
+    padding: .65rem .8rem;
+    border-radius: .4rem;
+    background: #edf5f2;
+}
+.result:empty { display: none; }
+.result.error { color: #812c24; background: #fdf0eb; }
+
+.macro,
+.table-heading { display: flex; align-items: center; justify-content: space-between; gap: .8rem; }
+.macro { flex-wrap: wrap; }
+#macro-state { margin: .25rem 0 0; color: #465f65; font-size: .9rem; }
+#employee-count { color: #465f65; font-variant-numeric: tabular-nums; }
+
+table { width: 100%; margin-top: .75rem; border-collapse: collapse; table-layout: fixed; }
+th, td { padding: .65rem .35rem; text-align: left; border-bottom: 1px solid #e3ebeb; overflow-wrap: anywhere; }
+th { color: #465f65; font-size: .85rem; }
+th:first-child { width: 4.5rem; }
+#empty { color: #465f65; margin: .85rem 0 .1rem; }

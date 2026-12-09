@@ -4,7 +4,19 @@
 
 Deniss Gasparovičs
 
-## Par projektu
+## P1 - Darbinieku saraksta pārvaldība
+
+P1 posmā tīmekļa lietotnē var pievienot, apskatīt un dzēst darbinieku ierakstus ar teksta komandām. Saskarne ļauj atsaukt izmaiņas un ierakstīt atkārtoti palaižamu makro.
+
+Atveriet [p1/index.html](p1/index.html) tīmekļa pārlūkā. Komandu piemēri, makro lietošana un pārbaužu rezultāti ir [P1 README](p1/README.md).
+
+## Iepriekšējie posmi
+
+- [N1 projekta iecere](docs/N1.md)
+- [Lietotāja darbību modelis un adaptācijas slieksnis](docs/modelis.md)
+- [N2 lietotāju profilu eksperiments](n2/README.md)
+
+## Sākotnējā projekta iecere
 
 Projekta mērķis ir izveidot tīmekļa lietotni ar adaptīvu filtru interfeisu personāla datu pārvaldībai.
 
